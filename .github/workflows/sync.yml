@@ -32,8 +32,8 @@ jobs:
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           PAGES_TO_SYNC: "12"
-          MAX_CATALOG_ITEMS: "900"
-          MAX_TMDB_NEW_LOOKUPS: "180"
+          MAX_CATALOG_ITEMS: "3000"
+          MAX_TMDB_NEW_LOOKUPS: "250"
         run: node sync.mjs
 
       - name: Commit & Push Updated Catalog (Triggers Cloudflare Deploy)
