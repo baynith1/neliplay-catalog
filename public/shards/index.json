@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "generatedAt": "2026-12-21T19:24:19.944Z",
+  "shardSize": 2500,
+  "totalShards": 1,
+  "totalArchivedItems": 922,
+  "totalServerItems": 120966,
+  "totalServerPages": 6049,
+  "shards": [
+    {
+      "shard": 0,
+      "file": "s_000.json",
+      "count": 922
+    }
+  ]
+}

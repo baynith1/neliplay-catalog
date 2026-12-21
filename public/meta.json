@@ -1,8 +1,17 @@
 {
-  "version": 1,
-  "generatedAt": "2026-01-01T00:00:00.000Z",
-  "totalItems": 0,
-  "totalEpisodes": 0,
-  "tmdbEnrichedCount": 0,
-  "activeEndpoint": "pending_first_sync"
+  "version": 2,
+  "generatedAt": "2026-12-21T19:24:19.944Z",
+  "activeEndpoint": "hongniuzy2.com (at/josn)",
+  "totalItems": 922,
+  "totalArchivedItems": 922,
+  "totalServerItems": 120966,
+  "totalServerPages": 6049,
+  "totalShards": 1,
+  "totalEpisodes": 11486,
+  "tmdbEnrichedCount": 158,
+  "midnightItemsCount": 120,
+  "nextBackfillPage": 49,
+  "nextMidnightPage": 7,
+  "totalMidnightPages": 228,
+  "liveSearchEnabled": true
 }
