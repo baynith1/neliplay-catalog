@@ -1,9 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T18:04:11.799Z",
-  "activeEndpoint": "hongniuzy2.com (at/josn)",
-  "totalItems": 1656,
-  "totalEpisodes": 16151,
-  "tmdbEnrichedCount": 582,
-  "nextBackfillPage": 113
+  "generatedAt": "2026-01-01T00:00:00.000Z",
+  "totalItems": 0,
+  "totalEpisodes": 0,
+  "tmdbEnrichedCount": 0,
+  "activeEndpoint": "pending_first_sync"
 }
