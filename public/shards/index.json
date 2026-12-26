@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T14:29:33.550Z",
+  "generatedAt": "2026-12-26T19:05:19.447Z",
   "shardSize": 2500,
-  "totalShards": 7,
-  "totalArchivedItems": 17233,
-  "totalServerItems": 121411,
+  "totalShards": 8,
+  "totalArchivedItems": 18125,
+  "totalServerItems": 121414,
   "totalServerPages": 6071,
   "shards": [
     {
@@ -40,7 +40,12 @@
     {
       "shard": 6,
       "file": "s_006.json",
-      "count": 2233
+      "count": 2500
+    },
+    {
+      "shard": 7,
+      "file": "s_007.json",
+      "count": 625
     }
   ]
 }
