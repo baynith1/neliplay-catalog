@@ -1,10 +1,10 @@
 {
   "version": 3,
   "schema": "compact_tmdb_v3",
-  "generatedAt": "2026-12-28T15:13:01.456Z",
+  "generatedAt": "2026-12-28T19:30:31.411Z",
   "shardSize": 2500,
   "totalShards": 11,
-  "totalArchivedItems": 25240,
+  "totalArchivedItems": 26075,
   "totalServerItems": 121565,
   "totalServerPages": 6079,
   "shards": [
@@ -61,7 +61,7 @@
     {
       "shard": 10,
       "file": "s_010.json",
-      "count": 240
+      "count": 1075
     }
   ]
 }
