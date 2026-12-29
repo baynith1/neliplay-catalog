@@ -1,12 +1,12 @@
 {
   "version": 3,
   "schema": "compact_tmdb_v3",
-  "generatedAt": "2026-12-29T02:36:28.238Z",
+  "generatedAt": "2026-12-29T10:06:30.003Z",
   "shardSize": 2500,
-  "totalShards": 11,
-  "totalArchivedItems": 26905,
-  "totalServerItems": 121565,
-  "totalServerPages": 6079,
+  "totalShards": 12,
+  "totalArchivedItems": 27713,
+  "totalServerItems": 121643,
+  "totalServerPages": 6083,
   "shards": [
     {
       "shard": 0,
@@ -61,7 +61,12 @@
     {
       "shard": 10,
       "file": "s_010.json",
-      "count": 1905
+      "count": 2500
+    },
+    {
+      "shard": 11,
+      "file": "s_011.json",
+      "count": 213
     }
   ]
 }
