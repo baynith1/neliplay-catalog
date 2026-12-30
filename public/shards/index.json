@@ -1,11 +1,11 @@
 {
   "version": 3,
   "schema": "compact_tmdb_v3",
-  "generatedAt": "2026-12-30T11:44:54.306Z",
+  "generatedAt": "2026-12-30T18:46:36.893Z",
   "shardSize": 2500,
   "totalShards": 13,
-  "totalArchivedItems": 30985,
-  "totalServerItems": 121730,
+  "totalArchivedItems": 31707,
+  "totalServerItems": 121736,
   "totalServerPages": 6087,
   "shards": [
     {
@@ -71,7 +71,7 @@
     {
       "shard": 12,
       "file": "s_012.json",
-      "count": 985
+      "count": 1707
     }
   ]
 }
